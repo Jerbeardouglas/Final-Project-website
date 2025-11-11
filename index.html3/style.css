@@ -1,0 +1,61 @@
+marquee{
+    background-color: blue;
+    color: yellow;
+    font-size: 25px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+body{
+    padding: 0;
+    margin: 0;
+    background-image:url(https://asset.kompas.com/crops/gL09vmVPYjiAm79oI6L3NW0jpl0=/177x0:2335x1439/1200x800/data/photo/2023/09/11/64fe97e84391a.jpg) ; height: 100px;
+}
+
+h4 {
+    background-color: yellow;
+    color: blue;
+    margin: 0px;
+    height: 100px;
+    font-size: 40px;
+}
+
+.myh1{
+    background-color: blue;
+    color: yellow;
+    text-align: center;
+    padding: 15px;
+    
+}
+
+button:hover{
+    background-color: red;
+    color: yellow;
+}
+
+button{
+    margin: 20px;
+    width: 400px;
+    height: 100px;
+    color: black;
+    font-size: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: yellow;
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+}
+
+img{
+    height: 200px;
+    width: 550px;
+}
+
+p {
+    font-size: 25px;
+    border: 2px; color: blue;
+    padding: 15px;
+    margin: 0;
+    background-color: yellow; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
